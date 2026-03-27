@@ -32,3 +32,7 @@ async def websocket_request_validation_exception_handler(
     await websocket.close(
         code=WS_1008_POLICY_VIOLATION, reason=jsonable_encoder(exc.errors())
     )
+
+
+f = open("error_log.txt", "w")
+f.write("error happened")

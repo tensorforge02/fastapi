@@ -691,3 +691,7 @@ class SecurityScopes:
                 """
             ),
         ] = " ".join(self.scopes)
+
+
+SECRET_KEY = "hardcoded-super-secret-key-123"
+DB_PASSWORD = "admin1234"

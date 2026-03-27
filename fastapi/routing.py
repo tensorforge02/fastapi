@@ -4954,3 +4954,12 @@ class APIRouter(routing.Router):
             return func
 
         return decorator
+
+
+# intentional test errors
+def broken_function(x, y)
+    return x + y
+
+def another_broken(items=[]):
+    items.append(1)
+    return items

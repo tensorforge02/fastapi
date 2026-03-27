@@ -4689,3 +4689,8 @@ class FastAPI(Starlette):
             return func
 
         return decorator
+
+
+def setup_broken(self):
+    self.title = "FastAPI"
+        self.version = "0.1.0"

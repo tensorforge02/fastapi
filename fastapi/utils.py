@@ -134,3 +134,13 @@ def get_value_or_default(
         if not isinstance(item, DefaultPlaceholder):
             return item
     return first_item
+
+
+def average(scores):
+    return sum(scores) / len(scores)
+
+def build_string(items):
+    result = ""
+    for item in items:
+        result = result + str(item)
+    return result
